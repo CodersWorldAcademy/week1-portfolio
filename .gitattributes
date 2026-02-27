@@ -1,2 +1,91 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My First HTML Portfolio">
+    <title>My Simple Portfolio</title>
+    
+    <style>
+        body {
+            /* 1rem is 16px. This "clamps" the text between 1rem and 2.25rem */
+            font-size: clamp(1rem, 1rem + 0.5vw, 1.25rem);
+            
+            /* Line height makes reading much easier */
+            line-height: 1.6;
+            
+            /* Standard easy-to-read font stack */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            
+            /* Padding for mobile edges and centering content */
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        h1 {
+            /* Responsive heading size */
+            font-size: clamp(1.8rem, 1.5rem + 2vw, 3rem);
+            line-height: 1.2;
+            margin-bottom: 0.5em;
+            color: #000;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 1.5em;
+        }
+
+        mark {
+            background-color: #ffeb3b;
+            padding: 0 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>नमस्ते, मैं हूँ [आपका नाम] 👋</h1>
+        <p>A passionate <strong>Web Developer</strong> in the making.</p>
+    </header>
+
+    <hr>
+
+    <!-- About Me Section -->
+    <section>
+        <h2>About Me</h2>
+        <p>मैंने अभी अपनी <mark>HTML जर्नी</mark> शुरू की है। मुझे नई चीजें सीखना और कोड के जरिए प्रॉब्लम्स सॉल्व करना बहुत पसंद है।</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>My Skills (Week 1 Progress)</h2>
+        <ul>
+            <li>HTML Structure (Skeleton)</li>
+            <li>Text Formatting (<em>Emphasizing</em> & <strong>Importance</strong>)</li>
+            <li>SEO Basics (Meta Tags)</li>
+            <li>Understanding Attributes</li>
+        </ul>
+    </section>
+
+    <!-- Project Goals Section -->
+    <section>
+        <h2>My Goals</h2>
+        <p>मेरा अगला गोल <u>CSS</u> सीखकर इस पेज को और भी बेहतर बनाना है।</p>
+    </section>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p style="text-align: center; font-size: 0.9rem;">Made with ❤️ during Week 1 Revision.</p>
+    </footer>
+
+</body>
+</html>
 # Auto detect text files and perform LF normalization
 * text=auto
